@@ -1,6 +1,6 @@
 |Sl.No|Student Name|Student USN|
 |-----|------------|-----------|
-|1|NagarajNaik|01fe20bcs179|
-|2|ManjunathHyagadi|01fe20bec168|
-|3|Poojayaraddi|01fe20bec229|
+|1|Nagaraj Naik|01fe20bcs179|
+|2|Manjunath Hyagadi|01fe20bec168|
+|3|Pooja Yaraddi|01fe20bec229|
 |4|
