@@ -11,7 +11,7 @@
 |4.|What should be the maximum weight of the toy?|350-450 gm|Constraints|
 |5.|What should be the size of the toy?|18 * 8 * 26 cm|Constraints|
 |6.|What is your budget?|Try to make it within 5000|Constraints|
-|7.|Should the model be a mechatronic model?|Yes|Constraints|
+|7.|Should the model be mechatronic?|Yes|Constraints|
 |8.|Do you want music in the toy?|Yes|Function|
 |9.|What other features are expected?|Alert whenever obstacles come|Function|
 |10.|Any specific elements required to be added?|Flashing lights with multicolors |Function|
@@ -29,4 +29,5 @@
 |4.|Entertain children|
 |5.|Low maintenance cost|
 
-## Problem definition version 1.1:-## 
+## Problem definition version 1.1:-
+Design a toy that serves as an entertaining child that should be child-safe, automatic, and portable and should have low maintenance.
