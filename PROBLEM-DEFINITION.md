@@ -1,4 +1,4 @@
-## # 1.1 QUESTIONS AND ANSWERS 
+## # 1 QUESTIONS AND ANSWERS 
 |Table 1: Questions and answers|
 |------------------------------|
 
@@ -17,8 +17,8 @@
 |10.|Any specific elements required to be added?|Flashing lights with multicolors |Function|
 |11.|what are your expectations?|The toy should have low maintenance cost and should be child safe|Objective|
 
-# 1.2 Identifying client's objectives 
-|Table 2: Objective identified|
+# 1.1 Identifying client's objectives 
+|Table 2: Objectives identified|
 |-----------------------------|
 
 |Sl.No| Objectives|
@@ -31,3 +31,20 @@
 
 ## Problem definition version 1.1:-
 Design a toy that serves as an entertaining child that should be child-safe, automatic, and portable and should have low maintenance.
+
+# 1.2 Identifying Client's Constraints
+
+|Table 2: Constraints identified|
+|-------------------------------|
+
+
+|Sl.No|Constraints|
+|-----|-----------|
+|1.|The toy should be of size 20 * 26 * 8 cm|
+|2.|The weight of toy around 350 - 450 gm|
+|3.|The budget of the toy should be within Rs.4000|
+|4.|The toy should work continuously 2-3 hours|
+|5.|The toy should be a mechatronic model|
+
+Problem definition version 1.2:-
+Design a toy that serves as an entertaining child that should be child-safe, automatic, and portable and should have low maintenance. The volume of the toy 20 * 26 * 8 cm, weight around 350 - 450 gm, the budget of the toy should be within 4000 and the toy should be a mechatronic model.
