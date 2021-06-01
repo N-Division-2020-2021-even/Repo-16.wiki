@@ -15,4 +15,16 @@
 |8.|Do you want music in the toy?|Yes|Function|
 |9.|What other features are expected?|Alert whenever obstacles come|Function|
 |10.|Any specific elements required to be added?|Flashing lights with multicolors |Function|
-|11.|what are your expectations?|The toy should have low maintenance cost and should be child safe|Objective| 
+|11.|what are your expectations?|The toy should have low maintenance cost and should be child safe|Objective|
+
+# 1.2 Identifying client's objectives 
+|Table 2: Objective identified|
+|-----------------------------|
+
+|Sl.No| Objectives|
+|-----|-----------|
+|1.|Toy should be autometic|
+|2.|Toy should be portable|
+|3.|Toy should be child safe|
+|4.|Entertain children|
+|5.|Low maintenance cost|
