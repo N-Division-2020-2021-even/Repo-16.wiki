@@ -62,8 +62,7 @@ Design a toy that serves as an entertaining child that should be child-safe, aut
 |5.|Making of beep sounds|
 
 ## Problem definition version 1.3:-
-Design a toy that serves as an entertaining child that should be child-safe, automatic, and portable and should have low maintenance. The volume of the toy 20 * 26 * 8 cm, weight around 350 - 450 gm, the budget of the toy should be within 4000 and the toy should be a mechatronic model. The benefit would be some type of entertainment for children. The main feature is the movement of the body and the making beep sounds. It should have flashing lights and music. It should indicate the charge of the battery and alert the user when obastacles come. It can be glowy, creative.
-
+Design a toy that entertains children and that should be child-safe, automatic, and portable and should have less maintenance. The size of the toy should not exceed 20 * 26 * 8 cm and weight should not exceed 350 gm, the budget of the toy should be within 4000 and the toy should be a mechatronic model.  The main feature is the movement of the body like rotating arms, rotating body, and the making beep sounds. It should have flashing lights and play music. It should indicate the user when obstacles come. 
 
 
 
