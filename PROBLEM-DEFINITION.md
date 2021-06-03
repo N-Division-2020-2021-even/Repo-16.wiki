@@ -46,5 +46,24 @@ Design a toy that serves as an entertaining child that should be child-safe, aut
 |4.|The toy should work continuously 2-3 hours|
 |5.|The toy should be a mechatronic model|
 
-Problem definition version 1.2:-
+## Problem definition version 1.2:-
 Design a toy that serves as an entertaining child that should be child-safe, automatic, and portable and should have low maintenance. The volume of the toy 20 * 26 * 8 cm, weight around 350 - 450 gm, the budget of the toy should be within 4000 and the toy should be a mechatronic model.
+
+# 1.3 Identifying Client's Functions
+|Table 3: Function identified|
+|----------------------------|
+
+|Sl.No| Functions|
+|-----|----------|
+|1.|The benefit would be some type of entertainment for children|
+|2.|Alert user when obstacles come|
+|3.|Indicate charge of battery|
+|4.|Movement of the body|
+|5.|Making of beep sounds|
+
+## Problem definition version 1.3:-
+Design a toy that serves as an entertaining child that should be child-safe, automatic, and portable and should have low maintenance. The volume of the toy 20 * 26 * 8 cm, weight around 350 - 450 gm, the budget of the toy should be within 4000 and the toy should be a mechatronic model. The benefit would be some type of entertainment for children. The main feature is the movement of the body and the making beep sounds. It should have flashing lights and music. It should indicate the charge of the battery and alert the user when obastacles come. It can be glowy, creative.
+
+
+
+
