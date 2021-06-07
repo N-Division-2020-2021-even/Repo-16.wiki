@@ -14,6 +14,8 @@ NEED STATEMENT: A Baby care center is in need of toys that entertain children.
 
 Interactive toys encourage cognitive development in children from a young age. They will start to recognize shapes and colors, patterns and numbers, as well as a number of different things. 
 
+TABLE 1: Information collected from various sources
+
 | Sl.No |Component/Part used|Mechanism of part|                  Link        |
 |-------|-------------------|-----------------|------------------------------|
 |1| Arduino mega| Programming the given task that is to be performed|             |
@@ -21,3 +23,5 @@ Interactive toys encourage cognitive development in children from a young age. T
 |3| DC motor | Helps in movement of the body |     |
 |4| Motion sensors | Move the arm to specific area|     |
 |5| Connecting cables| Make the necessary connection between components|     |
+|6| Arduino piano| Arduino is ready to accept the input from buttons. Each button is associated with a PWM signal  
+|7| LED blink module(Arduino board, LED, 220ohm resistor)| Blinking of lights|
