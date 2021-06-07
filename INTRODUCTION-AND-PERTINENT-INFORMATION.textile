@@ -1,4 +1,4 @@
-NEED STATEMENTS : A baby care center is in need of toys that entertain children. 
+NEED STATEMENT: A baby care center is in need of toys that entertain children. 
 
 # INTRODUCTION
              
