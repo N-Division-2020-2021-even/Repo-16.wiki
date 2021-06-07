@@ -1,4 +1,4 @@
-NEED STATEMENT: A baby care center is in need of toys that entertain children. 
+ 
 
 # INTRODUCTION
              
@@ -9,3 +9,15 @@ NEED STATEMENT: A baby care center is in need of toys that entertain children.
  
 From this, we build trust among our teammates, which also helps in the personality development and with individual self-confidence and co-ordination among us.
              The goal of this module is to move from defining the problem to designing a solution. We begin by learning about the exploration phase, and we will exit this phase with some design concepts.           
+
+NEED STATEMENT: A Baby care center is in need of toys that entertain children.
+
+Interactive toys encourage cognitive development in children from a young age. They will start to recognize shapes and colors, patterns and numbers, as well as a number of different things. 
+
+| Sl.No |  Component/Part used  |      Mechanism of part           |                             Link                   |
+|-------|-----------------------|----------------------------------|----------------------------------------------------|
+|1| Arduino mega| Programming the given task that is to be performed|                            |
+|2| Stepper motor| Movement of the arms |                 |
+|3| DC motor | Helps in movement of the body |     |
+|4| Motion sensors | Move the arm to specific area|     |
+|5| Connecting cables| Make the necessary connection between components|     |
