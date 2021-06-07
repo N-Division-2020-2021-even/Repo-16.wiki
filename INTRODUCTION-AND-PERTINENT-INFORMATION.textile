@@ -14,9 +14,9 @@ NEED STATEMENT: A Baby care center is in need of toys that entertain children.
 
 Interactive toys encourage cognitive development in children from a young age. They will start to recognize shapes and colors, patterns and numbers, as well as a number of different things. 
 
-| Sl.No |  Component/Part used  |      Mechanism of part           |                             Link                   |
-|-------|-----------------------|----------------------------------|----------------------------------------------------|
-|1| Arduino mega| Programming the given task that is to be performed|                            |
+| Sl.No |Component/Part used|Mechanism of part|                  Link        |
+|-------|-------------------|-----------------|------------------------------|
+|1| Arduino mega| Programming the given task that is to be performed|             |
 |2| Stepper motor| Movement of the arms |                 |
 |3| DC motor | Helps in movement of the body |     |
 |4| Motion sensors | Move the arm to specific area|     |
