@@ -1,0 +1,49 @@
+## 4.1: Weightage
+ 
+| Objective | Weightage|
+|-----------|----------|
+|1. Kid safety| 9|
+|2. Entertain| 8|
+|3. Battery capacity| 7|
+|4. Cost| 4|
+|5. Sensors| 6|
+|6. Size| 5|
+
+## 5: PUGH chart
+|Objectives| concept 1| concept 2 |concept 3|
+|----------|----------|-----------|---------|
+|1.Kid safety| ++ |datum| -|
+|2.Entertain|++|datum|+|
+|3.Battery capacity|-|datum|0|
+|4.Cost|+|datum|-|
+|5.Sensors|--|datum|+|
+|6.Size|+|datum|++|
+|+ score|43|0|24 |
+|-score|19|0|13 |
+|Total|24|0|11|
+
+## 6: Justification
+|Design idea no.| Objective | Score |  Justification             | 
+|---------------|-----------|-------|----------------------------|
+|1|Kid safety|++|As it is not movable it does not make any harm for baby |
+|  | Entertain|++| As it has many musical sounds it give more entertainment |  
+| |Battery|-| The capacity of the battery is less as compared to datum |
+| |Cost|+| As it is made up of plastic cost is less as that of datum| 
+| |Sensors|--| There is no usage of any sensors in this toy so, it is less good than datum |
+| |Size|+| As it's size is less which helps to carry easily |
+|2|Kid safety| datum|                      - |
+|  | Entertain| datum|                     - |
+| |Battery| datum|                         - |
+| |Cost| datum|                            - |
+| |Sensors| datum|                         - |
+| |Size| datum|                            - |
+|3|Kid safety| -| As it is made up of many circuits it's not fair to use, because it may affect child |
+|  | Entertain| + | It will attract and gave more entertainment |  
+| |Battery|0| As it has the same battery capacity as compared to datum |
+| |Cost|-| Its cost is more as compared to datum |
+| |Sensors|+| It sense the obstacles, so it is better |
+| |Size|++| Size is more as compared to datum |
+
+## 7: The concept selected is:
+![](https://github.com/N-Division-2020-2021-even/Repo-16/blob/main/Wiki_Images/Concept%201.jpeg)
+
